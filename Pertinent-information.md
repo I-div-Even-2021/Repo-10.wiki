@@ -1,5 +1,5 @@
  
-Pick and Place bot model 
+# Pick and Place bot model 
 ![](https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg)
 [1]
 Components required:
@@ -67,3 +67,22 @@ Citations:
 [8].https://www.electronicscomp.com/l293d-motor-driver-board
 
 [9].https://compoindia.com/product/315mhz-rf-transmitter-receiver-module-wireless-link-kit-for-arduino/gclid=Cj0KCQjw4v2EBhCtARIsACan3nyplu095R2u9XadTDDMAfTXcP9uN-a9C7uH35rnol-thh8esbUV5AwaAoTHEALw_wcB
+
+## MOBILE CONTROLLED PICK AND
+PLACE ROBOT USING ARDUINO
+1.** INTRODUCTION**
+The project aims in designing a Robot arm which is operated using bluetooth and a lso which is capable of
+Picking and Placing of many objects like tea bag.
+2.**HARD WARE**
+**Arduino UNO R3 board **is used in this project.Arduino is a micro controller board based on AT Mega
+328p.It has 14 digital input/output oins,6 analog outputs,16MHz quartz crystal,a USB connection,a power
+jack,an ISCP header and a reset button.It powers with a AC-DC adapter or battery toget started.The uno
+board has 1.0 of arduino softwareHC-05 module is a straightforward to use Blue tooth PP(serial port
+protocol) designed for clear wireless serial affiliation setup.It van be utilized in Master Slave
+configuration,making it an excellent resolutionfor wireless communication.It uses CSR Bluecore04 single
+chip with CMOS technology and with Adaptive FrequencyHopping.
+The **servo motor** can rotate upto 180 degree,sg and mg servo motors are used in this project it has metallic
+gear,it has torque of 10 kg/cm
+Red-positive,Brown-Negative
+
+
