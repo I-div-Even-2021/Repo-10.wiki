@@ -50,7 +50,7 @@ HC-SR04 sensor
 
 8.LEDs
 
-![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg)
+![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg) 
 
 9.ARDUINO UNO:
 The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The board has 14 digital I/O pins (six capable of PWM output), 6 analog I/O pins, and is programmable with the Arduino IDE (Integrated Development Environment), via a type B USB cable.
@@ -84,9 +84,9 @@ Estimated Cost:
 3.	RF module: 59 Rs + GST; [12]
 4. Arduino UNO : 999 rs + GST [14]
 5. Breadboard : 65 rs + GST [15]
-6. LED : 15 rs (set)
+6. LED : 15 rs (set) [16]
 
-Citations:
+Reference:
 
 [1].https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg
 
