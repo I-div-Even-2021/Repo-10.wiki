@@ -63,7 +63,7 @@ The Arduino Uno is an open-source microcontroller board based on the Microchip A
 
 Software requirements:
 
-Keil Uvision 3 software and Embedded C language.
+C, C++.
 
 | Sl no. | Electrical component            | Mechanical component | Mechanism                                                                                                     | links                                                                                                           |
 |--------|---------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
