@@ -65,8 +65,8 @@ Software requirements:
 
 Keil Uvision 3 software and Embedded C language.
 
-| Sl no. |       Electrical component      | Mechanical component |                                                   Mechanism                                                   |                                                      links                                                      |
-|:------:|:-------------------------------:|:--------------------:|:-------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|
+| Sl no. | Electrical component            | Mechanical component | Mechanism                                                                                                     | links                                                                                                           |
+|--------|---------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
 | 1.     | AT89S52 microcontroller         |                      | a low power, high performance CMOS 8-bit microcontroller with 8k bytes of in-system programmable flash memory | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
 | 2.     | L293D high-current half drivers |                      | provides bidirectional drive currents of upto 600-MA at voltage ranging from 4.5V to 36V                      | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
 | 3.     |                                 | DC motor             | converts electrical energy to mechanical energy.                                                              | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
@@ -75,14 +75,17 @@ Keil Uvision 3 software and Embedded C language.
 | 6.     | Ultrasonic sensor               |                      | It senses the obstacles.                                                                                      | http://www.robotplatform.com/knowledge/sensors/types_of_robot_sensors.html                                      |
 | 7.     | Buzzer                          |                      | Produces beep                                                                                                 | https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n |
 | 8.     | LEDs                            |                      | It produces light, useful for indication.                                                                     | https://oscarliang.com/use-led-in-robot-projects/                                                               |
-| 9.     | Arduino UNO                     |                      | It is used to read input and give output.     |                                                               
-|10.     |Bread Board                      |                      | it helps to connect components in a circuit   |
+| 9.     | Arduino UNO                     |                      | It is used to read input and give output.                                                                     | https://en.wikipedia.org/wiki/Arduino_Uno                                                                       |
+| 10.    | Bread Board                     |                      | it helps to connect components in a circuit                                                                   | https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all                                                |
 
 Estimated Cost:
 1.	AT89S52 microcontroller : 88.26 Rs; [10] 
 2.	L293D high-current half drivers: 135 Rs + GST; [11]
 3.	RF module: 59 Rs + GST; [12]
-4.      Arduino UNO : 999 Rs +GST; [14]
+4. Arduino UNO : 999 rs + GST [14]
+5. Breadboard : 65 rs + GST [15]
+6. LED : 15 rs (set)
+
 Citations:
 
 [1].https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg
@@ -114,5 +117,7 @@ Citations:
 [14].https://www.flipkart.com/arduino-uno-r3/p/itmehkjbvxxjr5zc
 
 [15].https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all
+
+[16]. https://www.roboelements.com/product/5pcs-3mm-blue-led/?gclid=CjwKCAjw_JuGBhBkEiwA1xmbRUb5Vy53dkR5Kb0dQpRYo5AI9pwP6rwZ7pIH_EjMQd9FtO1GqzrY9hoCUWwQAvD_BwE
 
 
