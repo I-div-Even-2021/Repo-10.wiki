@@ -42,4 +42,5 @@
 | Provide signals to the app  | Bluetooth         | Bluetooth    | Bluetooth        |           |
 
 **Sketches**
-![](https://imgur.com/a/2xUIB0S)
+
+![](https://github.com/I-div-Even-2021/Repo-10/blob/main/Exploration.jpg?raw=true)
