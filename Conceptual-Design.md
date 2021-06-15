@@ -42,5 +42,3 @@
 | Provide signals to the app  | Bluetooth         | Bluetooth    | Bluetooth        |           |
 
 **Sketches**
-
-
