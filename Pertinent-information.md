@@ -38,23 +38,40 @@ RF module image [5]
 
 End effector image [6]
 
+6.Ultrasonic senors
+
+![](https://www.intorobotics.com/wp-content/uploads/2013/01/The-HC-SR04-Ultrasonic-Sensor.jpg)
+
+HC-SR04 sensor
+
+7. Piezo Buzzer
+
+![](https://5.imimg.com/data5/SELLER/Default/2020/11/QJ/BZ/MK/37611021/buzzer-500x500.jpg)
+
+8.LEDs
+
+![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg)
+
 Software requirements:
 
 Keil Uvision 3 software and Embedded C language.
 
-|     Sl no.    	|     Electrical   component               	|     Mechanical   component    	|     Mechanism                                                                                                            	|     links                                                                      	|
-|---------------	|------------------------------------------	|-------------------------------	|--------------------------------------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------	|
-|     1.        	|     AT89S52   microcontroller            	|                               	|     a low power,   high performance CMOS 8-bit microcontroller with 8k bytes of in-system   programmable flash memory    	|     https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle       	|
-|     2.        	|     L293D   high-current half drivers    	|                               	|     provides   bidirectional drive currents of upto 600-MA at voltage ranging from 4.5V to   36V                         	|     https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle       	|
-|     3.        	|                                          	|     DC motor                  	|     converts   electrical energy to mechanical energy.                                                                   	|     https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle       	|
-|     4.        	|     RF module                            	|                               	|     It receives   the signals from the user and controls the actuation of the robot   accordingly.                       	|     https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle       	|
-|     5.        	|                                          	|     End effector              	|     facilitates   the gripping or handling objects                                                                       	|     https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle       	|
+| Sl no. |       Electrical component      | Mechanical component |                                                   Mechanism                                                   |                                                      links                                                      |
+|:------:|:-------------------------------:|:--------------------:|:-------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|
+| 1.     | AT89S52 microcontroller         |                      | a low power, high performance CMOS 8-bit microcontroller with 8k bytes of in-system programmable flash memory | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
+| 2.     | L293D high-current half drivers |                      | provides bidirectional drive currents of upto 600-MA at voltage ranging from 4.5V to 36V                      | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
+| 3.     |                                 | DC motor             | converts electrical energy to mechanical energy.                                                              | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
+| 4.     | RF module                       |                      | It receives the signals from the user and controls the actuation of the robot accordingly.                    | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
+| 5.     |                                 | End effector         | facilitates the gripping or handling objects                                                                  | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
+| 6.     | Ultrasonic sensor               |                      | It senses the obstacles.                                                                                      | http://www.robotplatform.com/knowledge/sensors/types_of_robot_sensors.html                                      |
+| 7.     | Buzzer                          |                      | Produces beep                                                                                                 | https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n |
+| 8.     | LEDs                            |                      | It produces light, useful for indication.                                                                     | https://oscarliang.com/use-led-in-robot-projects/                                                               |
 
 
 Estimated Cost:
-1.	AT89S52 microcontroller : 88.26 Rs; [7] 
-2.	L293D high-current half drivers: 135 Rs + GST; [8]
-3.	RF module: 59 Rs + GST; [9]
+1.	AT89S52 microcontroller : 88.26 Rs; [10] 
+2.	L293D high-current half drivers: 135 Rs + GST; [11]
+3.	RF module: 59 Rs + GST; [12]
 
 Citations:
 
@@ -70,11 +87,17 @@ Citations:
 
 [6].https://roboticsandautomationnews.com/wp-content/uploads/2019/09/weiss-gripper-3-copy.jpg
 
-[7].https://www.iodparts.com/part/at89s52-24au
+[7].http://www.robotplatform.com/knowledge/sensors/types_of_robot_sensors.html
 
-[8].https://www.electronicscomp.com/l293d-motor-driver-board
+[8].https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n
 
-[9].https://compoindia.com/product/315mhz-rf-transmitter-receiver-module-wireless-link-kit-for-arduino/gclid=Cj0KCQjw4v2EBhCtARIsACan3nyplu095R2u9XadTDDMAfTXcP9uN-a9C7uH35rnol-thh8esbUV5AwaAoTHEALw_wcB
+[9].https://oscarliang.com/use-led-in-robot-projects/
+
+[10].https://www.iodparts.com/part/at89s52-24au
+
+[11].https://www.electronicscomp.com/l293d-motor-driver-board
+
+[12].https://compoindia.com/product/315mhz-rf-transmitter-receiver-module-wireless-link-kit-for-arduino/gclid=Cj0KCQjw4v2EBhCtARIsACan3nyplu095R2u9XadTDDMAfTXcP9uN-a9C7uH35rnol-thh8esbUV5AwaAoTHEALw_wcB
 
 
 
