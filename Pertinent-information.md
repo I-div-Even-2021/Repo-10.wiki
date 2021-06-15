@@ -56,6 +56,11 @@ HC-SR04 sensor
 The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The board has 14 digital I/O pins (six capable of PWM output), 6 analog I/O pins, and is programmable with the Arduino IDE (Integrated Development Environment), via a type B USB cable.
 ![[13] Arduino UNO](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
 
+10.BreadBoard [15]
+
+![[15]](https://www.roboelements.com/wp-content/uploads/2017/08/400-Point-Solderless-Prototype-Breadboard.jpg.webp)
+
+
 Software requirements:
 
 Keil Uvision 3 software and Embedded C language.
@@ -71,7 +76,7 @@ Keil Uvision 3 software and Embedded C language.
 | 7.     | Buzzer                          |                      | Produces beep                                                                                                 | https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n |
 | 8.     | LEDs                            |                      | It produces light, useful for indication.                                                                     | https://oscarliang.com/use-led-in-robot-projects/                                                               |
 | 9.     | Arduino UNO                     |                      | It is used to read input and give output.     |                                                               
-          
+|10.     |Bread Board                      |                      | it helps to connect components in a circuit   |
 
 Estimated Cost:
 1.	AT89S52 microcontroller : 88.26 Rs; [10] 
@@ -108,5 +113,6 @@ Citations:
 
 [14].https://www.flipkart.com/arduino-uno-r3/p/itmehkjbvxxjr5zc
 
+[15].https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all
 
 
