@@ -42,3 +42,4 @@
 | Provide signals to the app  | Bluetooth         | Bluetooth    | Bluetooth        |           |
 
 **Sketches**
+![](https://imgur.com/a/2xUIB0S)
