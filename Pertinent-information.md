@@ -52,6 +52,10 @@ HC-SR04 sensor
 
 ![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg)
 
+9.ARDUINO UNO:
+The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The board has 14 digital I/O pins (six capable of PWM output), 6 analog I/O pins, and is programmable with the Arduino IDE (Integrated Development Environment), via a type B USB cable.
+![[13] Arduino UNO](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+
 Software requirements:
 
 Keil Uvision 3 software and Embedded C language.
@@ -66,13 +70,14 @@ Keil Uvision 3 software and Embedded C language.
 | 6.     | Ultrasonic sensor               |                      | It senses the obstacles.                                                                                      | http://www.robotplatform.com/knowledge/sensors/types_of_robot_sensors.html                                      |
 | 7.     | Buzzer                          |                      | Produces beep                                                                                                 | https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n |
 | 8.     | LEDs                            |                      | It produces light, useful for indication.                                                                     | https://oscarliang.com/use-led-in-robot-projects/                                                               |
-
+| 9.     | Arduino UNO                     |                      | It is used to read input and give output.     |                                                               
+          
 
 Estimated Cost:
 1.	AT89S52 microcontroller : 88.26 Rs; [10] 
 2.	L293D high-current half drivers: 135 Rs + GST; [11]
 3.	RF module: 59 Rs + GST; [12]
-
+4.      Arduino UNO : 999 Rs +GST; [14]
 Citations:
 
 [1].https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg
@@ -98,6 +103,10 @@ Citations:
 [11].https://www.electronicscomp.com/l293d-motor-driver-board
 
 [12].https://compoindia.com/product/315mhz-rf-transmitter-receiver-module-wireless-link-kit-for-arduino/gclid=Cj0KCQjw4v2EBhCtARIsACan3nyplu095R2u9XadTDDMAfTXcP9uN-a9C7uH35rnol-thh8esbUV5AwaAoTHEALw_wcB
+
+[13].https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg
+
+[14].https://www.flipkart.com/arduino-uno-r3/p/itmehkjbvxxjr5zc
 
 
 
