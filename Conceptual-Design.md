@@ -31,20 +31,30 @@
 |      7     | Provide signals to the app |    Radio signals    |   Bluetooth  |          wifi          | wired communication |
 
 **Selection of means**
-| Subfunctions                | Concept 1         | Concept 2    | Concept 3        | Concept 4 |
-|-----------------------------|-------------------|--------------|------------------|-----------|
-| Pick and release tea bags   | Pinch type        | Gripper      | Gripper          |           |
-| Move towards destination    | Belt              | Wheels       | conveyer belt    |           |
-| produce beep                | piezo buzzer      | piezo buzzer | magnetic  buzzer |           |
-| Avoid obstacles             | ultrasonic sensor | IR sensors   | IR sensor        |           |
-|  Indication for on and off. | LEDs              | LCD Display  | LED              |           |
-| control from the app        | MIT               | Kodu         | Alice            |           |
-| Provide signals to the app  | Bluetooth         | Bluetooth    | Bluetooth        |           |
+| Subfunctions                | Concept 1         | Concept 2    | Concept 3        | Concept 4         |
+|-----------------------------|-------------------|--------------|------------------|-------------------|
+| Pick and release tea bags   | Pinch type        | Gripper      | Gripper          | Impactive         |
+| Move towards destination    | Belt              | Wheels       | conveyer belt    | Wheels            |
+| produce beep                | piezo buzzer      | piezo buzzer | magnetic  buzzer | electromagnetic buzzer |
+| Avoid obstacles             | ultrasonic sensor | IR sensors   | IR sensor        | Proximity sensor  |
+|  Indication for on and off. | LEDs              | LCD Display  | LED              | LED               |
+| control from the app        | MIT               | Kodu         | Alice            | Mind storm        |
+| Provide signals to the app  | Bluetooth         | Bluetooth    | Bluetooth        | Bluetooth         |
 
 **Sketches**
 
+**Concept 1**
+
 ![](https://github.com/I-div-Even-2021/Repo-10/blob/main/Exploration.jpg?raw=true)
-![](https://github.com/I-div-Even-2021/Repo-10/blob/main/Sketch.jpeg?raw=true)
+
+**Concept 2**
+
 ![](https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-09%20at%2010.27.38%20AM%20(2).jpeg?raw=true)
+
+**Concept 3**
+
+![](https://github.com/I-div-Even-2021/Repo-10/blob/main/Sketch.jpeg?raw=true)
+
+**Concept 4**
 
 ![](https://github.com/I-div-Even-2021/Repo-10/blob/main/Jayaram.jpeg?raw=true)
