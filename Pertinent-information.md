@@ -16,8 +16,9 @@ Source: https://www.allaboutcircuits.com/technical-articles/what-is-a-microcontr
 
 ![](https://www.techtonics.in/image/cache/catalog/wp-content/Openkart%20New%20Product/l293d-motor-driver-ic-tech1414-8227-2-550x550.jpg)
 
+ L293D image [3]
 
- L293D image [3] 
+The L293 and L293D devices are quadruple high-current half-H drivers. The L293 is designed to provide bidirectional drive currents of up to 1 A at voltages from 4.5 V to 36 V. The L293D is designed to provide bidirectional drive currents of up to 600-mA at voltages from 4.5 V to 36 V. 
 
 3. DC motor:
 
@@ -25,18 +26,23 @@ Source: https://www.allaboutcircuits.com/technical-articles/what-is-a-microcontr
 
 DC motors image [4]
 
+They supply power for the movement of the arms. 
+
 4. RF module:
  
 ![](https://5.imimg.com/data5/NL/SV/MY-11936130/rf-transmitter-500x500.jpg)
 
 RF module image [5]
 
+An RF module (short for radio-frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices
+
 5. End Effector
 
 ![](https://hackaday.com/wp-content/uploads/2021/01/DIY-Arduino-Robot-Arm-Controlled-by-Hand-Gestures-_-Full-Tutorial-24-41-screenshot.png)
   
-
 End effector image [6]
+
+In robotics, an end effector is the device at the end of a robotic arm, designed to interact with the environment
 
 6.Ultrasonic senors
 
@@ -44,21 +50,31 @@ End effector image [6]
 
 HC-SR04 sensor
 
+An ultrasonic sensor is an electronic device that measures the distance of a target object by emitting ultrasonic sound waves, and converts the reflected sound into an electrical signal
+
 7. Piezo Buzzer
 
 ![](https://5.imimg.com/data5/SELLER/Default/2020/11/QJ/BZ/MK/37611021/buzzer-500x500.jpg)
 
+Piezo buzzers are simple devices that can generate basic beeps and tones.  They work by using a piezo crystal, a special material that changes shape when voltage is applied to it
+
 8.LEDs
 
-![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg) 
+![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg)
+
+LEDs are used to indicate the completion of tasks, on / off. 
 
 9.ARDUINO UNO:
-The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The board has 14 digital I/O pins (six capable of PWM output), 6 analog I/O pins, and is programmable with the Arduino IDE (Integrated Development Environment), via a type B USB cable.
+
 ![[13] Arduino UNO](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+
+The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The board has 14 digital I/O pins (six capable of PWM output), 6 analog I/O pins, and is programmable with the Arduino IDE (Integrated Development Environment), via a type B USB cable.
 
 10.BreadBoard [15]
 
 ![[15]](https://www.roboelements.com/wp-content/uploads/2017/08/400-Point-Solderless-Prototype-Breadboard.jpg.webp)
+
+A breadboard is a rectangular plastic board with a bunch of tiny holes in it. These holes let you easily insert electronic components to prototype
 
 
 Software requirements:
