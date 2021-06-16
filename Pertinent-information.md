@@ -7,40 +7,40 @@ Components required:
   
 
 AT89S52 image [2] 
-![](https://www.microchip.com/_images/products/medium/7fc023875a105e75b20d499bceda6d51.png) 
+![](https://5.imimg.com/data5/DW/IY/SW/SELLER-53963638/28-pin-pic-microcontroller-500x500.jpg)
 
 (Microcontroller: A microcontroller is an integrated circuit (IC) device used for controlling other portions of an electronic system, usually via a microprocessor unit (MPU), memory, and some peripherals. These devices are optimized for embedded applications that require both processing functionality and agile, responsive interaction with digital, analogue, or electromechanical components.
 Source: https://www.allaboutcircuits.com/technical-articles/what-is-a-microcontroller-introduction-component-characteristics-component/ )
 
 2. L293D high-current half drivers:
 
-![](https://robu.in/wp-content/uploads/2015/10/IMG_7268.jpg)
+![](https://www.techtonics.in/image/cache/catalog/wp-content/Openkart%20New%20Product/l293d-motor-driver-ic-tech1414-8227-2-550x550.jpg)
 
 
  L293D image [3] 
 
 3. DC motor:
 
-![](https://secureservercdn.net/160.153.138.219/00c.93d.myftpupload.com/wp-content/uploads/2020/06/2.png) 
+![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
 DC motors image [4]
 
 4. RF module:
  
-![](https://robu.in/wp-content/uploads/2016/05/FS1000A-433mHz-Tx-Rx-RF-Radio-Module-ROBU.IN_.jpg)
+![](https://5.imimg.com/data5/NL/SV/MY-11936130/rf-transmitter-500x500.jpg)
 
 RF module image [5]
 
 5. End Effector
 
-![](https://roboticsandautomationnews.com/wp-content/uploads/2019/09/weiss-gripper-3-copy.jpg)
+![](https://hackaday.com/wp-content/uploads/2021/01/DIY-Arduino-Robot-Arm-Controlled-by-Hand-Gestures-_-Full-Tutorial-24-41-screenshot.png)
   
 
 End effector image [6]
 
 6.Ultrasonic senors
 
-![](https://www.intorobotics.com/wp-content/uploads/2013/01/The-HC-SR04-Ultrasonic-Sensor.jpg)
+![](https://5.imimg.com/data5/QM/IE/MY-54265201/ultrasonic-sensor-500x500.jpg)
 
 HC-SR04 sensor
 
