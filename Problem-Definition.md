@@ -9,12 +9,12 @@
 | 7      	| Should the machine be fixed or portable?      	| Portable                                                                       	| Objective  	|
 | 8      	| How many tea bags should it pick per minute?  	| 3 to 4                                                                         	| Constraint 	|
 | 9      	| How should the machine look?                  	| The look should match the ambience of hotel.                                   	| Objective  	|
-| 10     	| What are the other expected features?         	| It should produce a beep after finishing the task.Hold the tea bag.            	| Function   	|
+| 10     	| What are the other expected features?         	| It should produce a beep after finishing the task. Hold the tea bag.            	| Function   	|
 | 11     	| How long must the robot work continuously?    	| It must work continuously for 3 hours atleast.                                 	| Constraint 	|
-| 12     	| What should be the maximum weight of machine? 	| It should be less than 3 kgs.                                                  	| Constraint 	|
+| 12     	| What should be the maximum weight of machine? 	| It should be less than 3 Kgs.                                                  	| Constraint 	|
 | 13     	| What kind of materials should be used?        	| The materials must be non-toxic and durable.                                               	| Objective  	|
-| 14     	| Extra features                                	| Light indcation for switch on and off.;Sense the box;Sense and avoid obstacles 	| Function   	|
-| 15     	| Features of the app                           	| It must have an attractive logo,in orange colour and name should be ROBOTEA.   	| Objective  	|
+| 14     	| Extra features                                	| Light indication for switch on and off;Sense the box;Sense and avoid obstacles 	| Function   	|
+| 15     	| Features of the app                           	| It must have an attractive logo, in orange colour and name should be ROBOTEA.   	| Objective  	|
 
 Basic survey requirments
 
@@ -40,13 +40,13 @@ Identify Constraints
 | Sl.no 	| Constraints                                  	|
 |-------	|----------------------------------------------	|
 | 1     	| It should rotate 180 degrees                  	|
-| 2     	| size must be 1.5 x 1.5 x 1.5 (cubic feet)          	|
-| 3     	| cost must be within 3000 rs                  	|
+| 2     	| size must be 1.5 x 1.5 x 1.5 (cubic feet)        	|
+| 3     	| cost must be within 3000 Rs                  	|
 | 4     	| It should be able to lift 2-3 grams at once. 	|
 | 5     	| It must work continuously for 3 hours        	|
 | 6     	| It should weigh less.                        	|
 
-**Problem definition version 1.2:** Design an app-controlled bot which should be portable and match the ambience of hotel, made up of non-toxic materials,the machine should not exceed volume of 3.375 cubic feet and must cost within 3000 rs, it should be able to lift 2-3 grams at once and must work continuously for 3 hours, it should weigh less.
+**Problem definition version 1.2:** Design an app-controlled bot which should be portable and match the ambience of hotel, made up of non-toxic materials the machine should not exceed volume of 3.375 cubic feet and must cost within 3000 Rs, it should be able to lift 2-3 grams at once and must work continuously for 3 hours, it should weigh less.
 
 Establish Functions
 
@@ -61,5 +61,5 @@ Establish Functions
 | 7      | Control bot using mobile app                       |
 | 8      | Sense and avoid obstacles.                         |
 
-**Problem definition version 1.3**:  Design an app-controlled bot which should be portable and match the ambience of hotel, made up of non-toxic materials,the machine should not exceed volume of 3.375 cubic feet and must cost within 3000 rs, it should be able to lift 2-3 grams at once and must work continuously for 3 hours, it should weigh less. It should indicate whether it is switched on or off. It must hold the bags and should also sense the box and must indicate the completion of task by producing the beep. It should also sense and avoid the obstacles while moving towards the destination.
+**Problem definition version 1.3**:  Design an app-controlled bot which should be portable and match the ambience of hotel, made up of non-toxic materials the machine should not exceed volume of 3.375 cubic feet and must cost within 3000 Rs, it should be able to lift 2-3 grams at once and must work continuously for 3 hours, it should weigh less. It should indicate whether it is switched on or off. It must hold the bags and should also sense the box and must indicate the completion of task by producing the beep. It should also sense and avoid the obstacles while moving towards the destination.
 
