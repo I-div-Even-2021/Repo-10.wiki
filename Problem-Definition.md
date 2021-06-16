@@ -1,6 +1,6 @@
 | Sl. NO 	|                   Questions                   	|                                     Answers                                    	|    O/F/C   	|
 |:------:	|:---------------------------------------------:	|:------------------------------------------------------------------------------:	|:----------:	|
-| 1      	| what will be the main use of the product?     	| To pick and place tea bags                                                     	| Function   	|
+| 1      	| what will be the main use of the product?     	| To pick and place tea bags in the tea industry                                                     	| Function   	|
 | 2      	| How much degree should the machine rotate?    	| 180 degree                                                                     	| Constraint 	|
 | 3      	| What should be the dimensions?                	| 1.5 x 1.5 x 1.5 cubic feet                                                            	| Constraint 	|
 | 4      	| What should be the budget?                    	| ₹ 3000 /-                                                                        	| Constraint 	|
