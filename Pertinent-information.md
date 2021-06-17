@@ -5,6 +5,19 @@
 
 ## Types of robotic arms
 
+A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement.
+
+(<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.34.45%20PM.jpeg?raw=true" align="left" height="400" width="400" ></a>) (<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.29.37%20PM.jpeg?raw=true" align="left" height="400" width="400" ></a>)
+
+(<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.54.14%20PM(2).jpeg?raw=true" align="left" height="400" width="400" ></a>) (<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.54.14%20PM.jpeg?raw=true" align="left" height="400" width="400" ></a>)
+
+Cartesian robot / Gantry robot: Used for pick and place work, application of sealant, assembly operations, handling machine tools and arc welding. It is a robot whose arm has three prismatic joints, whose axes are coincident with a Cartesian coordinator.
+
+SCARA robot: Used for pick and place work, application of sealant, assembly operations and handling machine tools. This robot features two parallel rotary joints to provide compliance in a plane.
+
+Collaborative robot / Co bot: Co bot applications contrast with traditional industrial robot applications in which robots are isolated from human contact. Co bot safety may rely on lightweight construction materials, rounded edges, an the inherent limitation of speed and force, or on sensors and software that ensures safe behavior.
+
+Polar robot: Used for handling machine tools, spot welding, die casting, fettling machines, gas welding and arc welding. It is a robot whose axes form a polar coordinate system.
 
 
 
