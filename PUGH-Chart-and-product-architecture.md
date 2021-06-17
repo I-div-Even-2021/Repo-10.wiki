@@ -1,4 +1,13 @@
 # PUGH CHART
+|                          Objectives                         | Weights |
+|:-----------------------------------------------------------:|:-------:|
+|                         Portability                         |    9    |
+|             It should be aesthetically  pleasing            |       7 |
+| The materials used must  be hard,durable  and light weight. |       5 |
+|                        User friendly                        |    4    |
+
+
+
 
 |                      Design Objectives                     | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |:----------------------------------------------------------:|:-------:|:--------:|:--------:|:--------:|:--------:|
@@ -34,3 +43,43 @@
 |            | The materials used must be hard, durable and light weight. |        5        | Materials used and quite heavy                          |
 |            |                        User friendly                       |        -8       | There are many units to control                         |
 |            |                                                            |                 |                                                         |
+
+
+# PRODUCT ARCHITECTURE
+## Function Clustering
+
+
+
+
+| Activity 2.2  : Subsystem List |                |
+|:------------------------------:|:--------------:|
+|             SL. No.            |    Subsystem   |
+|                1               | Handling unit  |
+|                2               | Mobile unit    |
+|                3               | Interface unit |
+|                4               | Casing         |
+
+### Interaction details
+| Subsystem 1 | Subsystem 2  | Subsystem 3 | Subsystem 4 |
+|-------------|--------------|-------------|-------------|
+| Data        |              | ✓           |             |
+| Material    |              |             |             |
+| Spatial     |       ✓      |             | ✓           |
+|             |              |             |             |
+| Subsystem 2 |  Subsystem 1 | Subsystem 3 | Subsystem 4 |
+| Data        |              | ✓           |             |
+| Material    |              |             |             |
+| Spatial     | ✓            | ✓           | ✓           |
+|             |              |             |             |
+| Subsystem 3 |  Subsystem 1 | Subsystem 2 | Subsystem 4 |
+| Data        | ✓            | ✓           |             |
+| Material    |              |             |             |
+| Spatial     |              | ✓           | ✓           |
+|             |              |             |             |
+| Subsystem 4 | Subsystem 1  | Subsystem 2 | Subsystem 3 |
+| Data        |              |             |             |
+| Material    |              |             |             |
+| Spatial     | ✓            | ✓           | ✓           |
+
+
+
