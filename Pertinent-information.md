@@ -1,15 +1,16 @@
  
 # Pick and Place bot model 
-![](https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg)
+<a href="url"><img src="https://camo.githubusercontent.com/bc7f440a45f95e40a4eedb28a09ad85943a22ae3c33e47d7d08b175084267ce0/68747470733a2f2f73332d61702d736f757468656173742d312e616d617a6f6e6177732e636f6d2f6173736574732e736b7966696c6162732e636f6d2f696d616765732f646973706c617970696374757265732f72662d636f6e74726f6c6c65642d7069636b2d616e642d706c6163652d726f626f742d76656869636c652e6a7067" align="center" height="300" width="500" ></a>
+
 [1]
 
 ## Types of robotic arms
 
 A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement.
 
-(<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.34.45%20PM.jpeg?raw=true" align="left" height="400" width="400" ></a>) (<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.29.37%20PM.jpeg?raw=true" align="left" height="400" width="400" ></a>)
+<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/raw/main/WhatsApp%20Image%202021-06-16%20at%205.34.45%20PM.jpeg?raw=true" align="center" height="300" width="300" ></a> <a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/raw/main/WhatsApp%20Image%202021-06-16%20at%205.29.37%20PM.jpeg?raw=true" align="center" height="300" width="400" ></a>
 
-(<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.54.14%20PM(2).jpeg?raw=true" align="left" height="400" width="400" ></a>) (<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/blob/main/WhatsApp%20Image%202021-06-16%20at%205.54.14%20PM.jpeg?raw=true" align="left" height="400" width="400" ></a>)
+<a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/raw/main/WhatsApp%20Image%202021-06-16%20at%205.54.14%20PM(2).jpeg?raw=true" align="center" height="300" width="300" ></a> <a href="url"><img src="https://github.com/I-div-Even-2021/Repo-10/raw/main/WhatsApp%20Image%202021-06-16%20at%205.54.14%20PM.jpeg?raw=true" align="center" height="300" width="400" ></a>
 
 Cartesian robot / Gantry robot: Used for pick and place work, application of sealant, assembly operations, handling machine tools and arc welding. It is a robot whose arm has three prismatic joints, whose axes are coincident with a Cartesian coordinator.
 
@@ -24,17 +25,17 @@ Polar robot: Used for handling machine tools, spot welding, die casting, fettlin
 ### Components required:
 
 1. AT89S52 microcontroller:
-  
 
+<a href="url"><img src="https://camo.githubusercontent.com/e2c40e12383c561a479ab3cba0356ad2627d70bb564b24bf6eb6ccfb3e9f19a8/68747470733a2f2f352e696d696d672e636f6d2f64617461352f44572f49592f53572f53454c4c45522d35333936333633382f32382d70696e2d7069632d6d6963726f636f6e74726f6c6c65722d353030783530302e6a7067" align="center" height="300" width="300" ></a>
+ 
 AT89S52 image [2] 
-![](https://5.imimg.com/data5/DW/IY/SW/SELLER-53963638/28-pin-pic-microcontroller-500x500.jpg)
 
 (Microcontroller: A microcontroller is an integrated circuit (IC) device used for controlling other portions of an electronic system, usually via a microprocessor unit (MPU), memory, and some peripherals. These devices are optimized for embedded applications that require both processing functionality and agile, responsive interaction with digital, analogue, or electromechanical components.
 Source: https://www.allaboutcircuits.com/technical-articles/what-is-a-microcontroller-introduction-component-characteristics-component/ )
 
 2. L293D high-current half drivers:
 
-![](https://www.techtonics.in/image/cache/catalog/wp-content/Openkart%20New%20Product/l293d-motor-driver-ic-tech1414-8227-2-550x550.jpg)
+<a href="url"><img src="https://camo.githubusercontent.com/429358daf008eea84427db52c1067e288f27a520dd5644a0ec7bea802c1b9b4c/68747470733a2f2f7777772e74656368746f6e6963732e696e2f696d6167652f63616368652f636174616c6f672f77702d636f6e74656e742f4f70656e6b6172742532304e657725323050726f647563742f6c323933642d6d6f746f722d6472697665722d69632d74656368313431342d383232372d322d353530783535302e6a7067" align="center" height="300" width="300" ></a>
 
  L293D image [3]
 
@@ -42,15 +43,15 @@ The L293 and L293D devices are quadruple high-current half-H drivers. The L293 i
 
 3. DC motor:
 
-![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+<a href="url"><img src="https://camo.githubusercontent.com/0ca9658487e6c73f2c262547ce09c9a35ab3d1e0fd36d088f304f8ec8e0941b7/68747470733a2f2f352e696d696d672e636f6d2f64617461352f4b412f48522f4d592d383731363331302f72732d3737352d3730303072706d2d3132762d64632d6d6f746f722d353030783530302e6a706567" align="center" height="300" width="300" ></a>
 
 DC motors image [4]
 
 They supply power for the movement of the arms. 
 
 4. RF module:
- 
-![](https://5.imimg.com/data5/NL/SV/MY-11936130/rf-transmitter-500x500.jpg)
+
+<a href="url"><img src="https://camo.githubusercontent.com/19573ebf52a0d2b6acd243221e8c93249f550cba933f527fafd7ee2924955cc3/68747470733a2f2f352e696d696d672e636f6d2f64617461352f4e4c2f53562f4d592d31313933363133302f72662d7472616e736d69747465722d353030783530302e6a7067" align="center" height="300" width="300" ></a>)
 
 RF module image [5]
 
@@ -58,7 +59,7 @@ An RF module (short for radio-frequency module) is a (usually) small electronic 
 
 5. End Effector
 
-![](https://hackaday.com/wp-content/uploads/2021/01/DIY-Arduino-Robot-Arm-Controlled-by-Hand-Gestures-_-Full-Tutorial-24-41-screenshot.png)
+<a href="url"><img src="https://camo.githubusercontent.com/6e47cc53e6989631a743dccddb9a095f02efbb879944966faed4db0228a053c4/68747470733a2f2f6861636b616461792e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032312f30312f4449592d41726475696e6f2d526f626f742d41726d2d436f6e74726f6c6c65642d62792d48616e642d47657374757265732d5f2d46756c6c2d5475746f7269616c2d32342d34312d73637265656e73686f742e706e67" align="center" height="300" width="300" ></a>
   
 End effector image [6]
 
@@ -66,7 +67,7 @@ In robotics, an end effector is the device at the end of a robotic arm, designed
 
 6.Ultrasonic senors
 
-![](https://5.imimg.com/data5/QM/IE/MY-54265201/ultrasonic-sensor-500x500.jpg)
+<a href="url"><img src="https://camo.githubusercontent.com/5d1bb4ada3218e0128598f34959aebfaa1ec9ac02ef729cdb6cf1f5546e6b4a6/68747470733a2f2f352e696d696d672e636f6d2f64617461352f514d2f49452f4d592d35343236353230312f756c747261736f6e69632d73656e736f722d353030783530302e6a7067" align="center" height="300" width="300" ></a>
 
 HC-SR04 sensor
 
@@ -74,19 +75,19 @@ An ultrasonic sensor is an electronic device that measures the distance of a tar
 
 7. Piezo Buzzer
 
-![](https://5.imimg.com/data5/SELLER/Default/2020/11/QJ/BZ/MK/37611021/buzzer-500x500.jpg)
+<a href="url"><img src="https://camo.githubusercontent.com/3b20875fda9741a9167729fd8afd6e898c11caad5d72c68e840d3c870acf6a88/68747470733a2f2f352e696d696d672e636f6d2f64617461352f53454c4c45522f44656661756c742f323032302f31312f514a2f425a2f4d4b2f33373631313032312f62757a7a65722d353030783530302e6a7067" align="center" height="300" width="300" ></a>
 
 Piezo buzzers are simple devices that can generate basic beeps and tones.  They work by using a piezo crystal, a special material that changes shape when voltage is applied to it
 
 8.LEDs
 
-![](https://oscarliang.com/ctt/uploads/2011/11/5-led.jpg)
+<a href="url"><img src="https://camo.githubusercontent.com/155e36c5a4cc7b74cfe79bd3f69e4b0a7b05ca4ae083fac5d968eb6681c0a8f5/68747470733a2f2f6f736361726c69616e672e636f6d2f6374742f75706c6f6164732f323031312f31312f352d6c65642e6a7067" align="center" height="300" width="300" ></a>
 
 LEDs are used to indicate the completion of tasks, on / off. 
 
 9.ARDUINO UNO:
 
-![[13] Arduino UNO](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+<a href="url"><img src="https://camo.githubusercontent.com/19644128a8fddeff25544f94fca949ac317ee4f7d8606c4cb49e8a1295fc1f0b/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f332f33382f41726475696e6f5f556e6f5f2d5f52332e6a7067" align="center" height="300" width="300" ></a>
 
 The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The board has 14 digital I/O pins (six capable of PWM output), 6 analog I/O pins, and is programmable with the Arduino IDE (Integrated Development Environment), via a type B USB cable.
 
