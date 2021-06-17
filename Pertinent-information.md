@@ -102,25 +102,32 @@ A breadboard is a rectangular plastic board with a bunch of tiny holes in it. Th
 
 <a href="url"><img src="https://5.imimg.com/data5/AD/IX/MY-9215569/sg-90-servo-motor-500x500.jpg" align="center" height="300" width="300" ></a>
 
-A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. [17]
 
+12. Wheel:
+
+<a href="url"><img src="https://robu.in/wp-content/uploads/2015/10/Robot-Wheel-7cm-Dia.-x-4cm-Width-3.jpg" align="center" height="300" width="300" ></a>
+
+<a href="url"><img src="https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBACTBerco/assets.files/pictures/components-productlines/berco-track-systems/harvester_2_image_h664.jpg" align="center" height="300" width="300" ></a> [18]
 
 Software requirements:
 
 C, C++.
 
-| Sl no. | Electrical component            | Mechanical component | Mechanism                                                                                                     | links                                                                                                           |
-|--------|---------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| 1.     | AT89S52 microcontroller         |                      | a low power, high performance CMOS 8-bit microcontroller with 8k bytes of in-system programmable flash memory | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
-| 2.     | L293D high-current half drivers |                      | provides bidirectional drive currents of upto 600-MA at voltage ranging from 4.5V to 36V                      | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
-| 3.     |                                 | DC motor             | converts electrical energy to mechanical energy.                                                              | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
-| 4.     | RF module                       |                      | It receives the signals from the user and controls the actuation of the robot accordingly.                    | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
-| 5.     |                                 | End effector         | facilitates the gripping or handling objects                                                                  | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                            |
-| 6.     | Ultrasonic sensor               |                      | It senses the obstacles.                                                                                      | http://www.robotplatform.com/knowledge/sensors/types_of_robot_sensors.html                                      |
-| 7.     | Buzzer                          |                      | Produces beep                                                                                                 | https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n |
-| 8.     | LEDs                            |                      | It produces light, useful for indication.                                                                     | https://oscarliang.com/use-led-in-robot-projects/                                                               |
-| 9.     | Arduino UNO                     |                      | It is used to read input and give output.                                                                     | https://en.wikipedia.org/wiki/Arduino_Uno                                                                       |
-| 10.    | Bread Board                     |                      | it helps to connect components in a circuit                                                                   | https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all                                                |
+| Sl no. | Electrical component            | Mechanical component | Mechanism                                                                                                     | links                                                                                                                                       |
+|--------|---------------------------------|----------------------|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| 1.     | AT89S52 microcontroller         |                      | a low power, high performance CMOS 8-bit microcontroller with 8k bytes of in-system programmable flash memory | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                                                        |
+| 2.     | L293D high-current half drivers |                      | provides bidirectional drive currents of upto 600-MA at voltage ranging from 4.5V to 36V                      | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                                                        |
+| 3.     | DC motor                        |                      | converts electrical energy to mechanical energy.                                                              | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                                                        |
+| 4.     | RF module                       |                      | It receives the signals from the user and controls the actuation of the robot accordingly.                    | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                                                        |
+| 5.     |                                 | End effector         | facilitates the gripping or handling objects                                                                  | https://www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle                                                                        |
+| 6.     | Ultrasonic sensor               |                      | It senses the obstacles.                                                                                      | http://www.robotplatform.com/knowledge/sensors/types_of_robot_sensors.html                                                                  |
+| 7.     | Buzzer                          |                      | Produces beep                                                                                                 | https://www.indiamart.com/proddetail/piezo-5-12v-dc-buzzer-sounder-for-electronics-22852011855.html?pos=5&pla=n                             |
+| 8.     | LEDs                            |                      | It produces light, useful for indication.                                                                     | https://oscarliang.com/use-led-in-robot-projects/                                                                                           |
+| 9.     | Arduino UNO                     |                      | It is used to read input and give output.                                                                     | https://en.wikipedia.org/wiki/Arduino_Uno                                                                                                   |
+| 10.    | Bread Board                     |                      | it helps to connect components in a circuit                                                                   | https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all                                                                            |
+| 11.    | Servo motors                    |                      | Helps in rotatary motion                                                                                      | https://en.wikipedia.org/wiki/Servomotor                                                                                                    |
+| 12.    |                                 | Wheels/Track system  | Helps the robot to move in desired direction.                                                                 | https://www.researchgate.net/figure/Structure-of-the-tracked-mobile-robot-22-Composition-of-the-control-hardware-The-control_fig1_276184188 |
 
 Estimated Cost:
 1.	AT89S52 microcontroller : 88.26 Rs; [10] 
@@ -163,5 +170,9 @@ Reference:
 [15].https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all
 
 [16]. https://www.roboelements.com/product/5pcs-3mm-blue-led/?gclid=CjwKCAjw_JuGBhBkEiwA1xmbRUb5Vy53dkR5Kb0dQpRYo5AI9pwP6rwZ7pIH_EjMQd9FtO1GqzrY9hoCUWwQAvD_BwE
+
+[17]. https://en.wikipedia.org/wiki/Servomotor
+
+[18]. https://www.researchgate.net/figure/Structure-of-the-tracked-mobile-robot-22-Composition-of-the-control-hardware-The-control_fig1_276184188
 
 
