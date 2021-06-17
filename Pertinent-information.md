@@ -47,7 +47,7 @@ The L293 and L293D devices are quadruple high-current half-H drivers. The L293 i
 
 DC motors image [4]
 
-They supply power for the movement of the arms. 
+A DC motor is any of a class of rotary electrical motors that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current in part of the motor.
 
 4. RF module:
 
@@ -55,7 +55,7 @@ They supply power for the movement of the arms.
 
 RF module image [5]
 
-An RF module (short for radio-frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices
+An RF module (short for radio-frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices. This wireless communication may be accomplished through optical communication or through radio-frequency (RF) communication. For many applications, the medium of choice is RF since it does not require line of sight. RF communications incorporate a transmitter and a receiver. 
 
 5. End Effector
 
@@ -63,7 +63,7 @@ An RF module (short for radio-frequency module) is a (usually) small electronic 
   
 End effector image [6]
 
-In robotics, an end effector is the device at the end of a robotic arm, designed to interact with the environment
+In robotics, an end effector is the device at the end of a robotic arm. An end effector can be seen as the part of a robot that interacts with the work environment. This does not refer to the wheels of a mobile robot or the feet of a humanoid robot, which are not end effectors but rather part of a robot's mobility.
 
 6.Ultrasonic senors
 
@@ -71,19 +71,20 @@ In robotics, an end effector is the device at the end of a robotic arm, designed
 
 HC-SR04 sensor
 
+A sensor is a device, module, machine, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics.
 An ultrasonic sensor is an electronic device that measures the distance of a target object by emitting ultrasonic sound waves, and converts the reflected sound into an electrical signal
 
 7. Piezo Buzzer
 
 <a href="url"><img src="https://camo.githubusercontent.com/3b20875fda9741a9167729fd8afd6e898c11caad5d72c68e840d3c870acf6a88/68747470733a2f2f352e696d696d672e636f6d2f64617461352f53454c4c45522f44656661756c742f323032302f31312f514a2f425a2f4d4b2f33373631313032312f62757a7a65722d353030783530302e6a7067" align="center" height="300" width="300" ></a>
 
-Piezo buzzers are simple devices that can generate basic beeps and tones.  They work by using a piezo crystal, a special material that changes shape when voltage is applied to it
+A buzzer or beeper is an audio signalling device, which may be mechanical, electromechanical, or piezoelectric (piezo for short). Typical uses of buzzers and beepers include alarm devices, timers, and confirmation of user input such as a mouse click or keystroke. Piezo buzzers are simple devices that can generate basic beeps and tones.  They work by using a piezo crystal, a special material that changes shape when voltage is applied to it
 
 8.LEDs
 
 <a href="url"><img src="https://camo.githubusercontent.com/155e36c5a4cc7b74cfe79bd3f69e4b0a7b05ca4ae083fac5d968eb6681c0a8f5/68747470733a2f2f6f736361726c69616e672e636f6d2f6374742f75706c6f6164732f323031312f31312f352d6c65642e6a7067" align="center" height="300" width="300" ></a>
 
-LEDs are used to indicate the completion of tasks, on / off. 
+A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. LEDs are used to indicate the completion of tasks, on / off. To turn on an LED, the Arduino needs to send a HIGH signal to one of it's pins. To turn off the LED, it needs to send a LOW signal to the pin. You can make the LED flash by changing the length of the HIGH and LOW states.
 
 9.ARDUINO UNO:
 
@@ -96,6 +97,12 @@ The Arduino Uno is an open-source microcontroller board based on the Microchip A
 ![[15]](https://www.roboelements.com/wp-content/uploads/2017/08/400-Point-Solderless-Prototype-Breadboard.jpg.webp)
 
 A breadboard is a rectangular plastic board with a bunch of tiny holes in it. These holes let you easily insert electronic components to prototype
+
+11. Servo Motor
+
+<a href="url"><img src="https://5.imimg.com/data5/AD/IX/MY-9215569/sg-90-servo-motor-500x500.jpg" align="center" height="300" width="300" ></a>
+
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
 
 
 Software requirements:
