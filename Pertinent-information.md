@@ -2,7 +2,14 @@
 # Pick and Place bot model 
 ![](https://s3-ap-southeast-1.amazonaws.com/assets.skyfilabs.com/images/displaypictures/rf-controlled-pick-and-place-robot-vehicle.jpg)
 [1]
-Components required:
+
+## Types of robotic arms
+
+
+
+
+### Components required:
+
 1. AT89S52 microcontroller:
   
 
