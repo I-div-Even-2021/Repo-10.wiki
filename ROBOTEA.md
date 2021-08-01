@@ -1,4 +1,4 @@
-# TEAM 10
+### TEAM 10
 
 Need statement: _Pick and Place bot_
 
